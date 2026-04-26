@@ -1,9 +1,21 @@
 # better-tailwindcss: #360
 
-Run the linter with:
+1. Clone this branch
 
-```sh
-npm run lint
-```
+  ```sh
+  git clone --branch better-tailwindcss/#360 https://github.com/schoero/repro.git
+  ```
 
-See that only `c-class` is reported and `a-class` and `b-class` are detected correctly.
+2. Install dependencies:
+
+  ```sh
+  npm install
+  ```
+
+3. Run the linter with:
+
+  ```sh
+  npm run lint
+  ```
+
+  See that only `c-class` is reported and `a-class` and `b-class` are detected correctly.
