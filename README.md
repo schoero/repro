@@ -3,19 +3,19 @@
 1. Clone this branch
 
   ```sh
-  git clone --branch better-tailwindcss/#360 https://github.com/schoero/repro.git
+  git clone --branch better-tailwindcss/#365 https://github.com/schoero/repro.git
   ```
 
 2. Install dependencies:
 
   ```sh
-  npm install
+  pnpm install
   ```
 
 3. Run the linter with:
 
   ```sh
-  npm run lint
+  pnpm lint
   ```
 
-  See that only `c-class` is reported and `a-class` and `b-class` are detected correctly.
+  See that ESLint loads correctly only `b-class` is reported while `a-class` is valid.

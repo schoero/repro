@@ -1,13 +1,11 @@
 {
+  "type": "module",
   "scripts": {
     "lint": "eslint ."
   },
   "devDependencies": {
     "@html-eslint/parser": "^0.59.0",
     "eslint": "^10.2.1",
-    "tailwindcss": "^4.2.4"
-  },
-  "dependencies": {
     "eslint-plugin-better-tailwindcss": "^4.4.1"
   }
 }

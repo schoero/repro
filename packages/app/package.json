@@ -1,0 +1,6 @@
+{
+  "type": "module",
+  "dependencies": {
+    "tailwindcss": "^4.2.4"
+  }
+}

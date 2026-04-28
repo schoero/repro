@@ -2,7 +2,7 @@ import eslintParserHTML from "@html-eslint/parser";
 import eslintPluginBetterTailwindcss from "eslint-plugin-better-tailwindcss";
 
 export default {
-    files: ["**/*.html"],
+    files: ["packages/app/**/*.html"],
     languageOptions: {
       parser: eslintParserHTML
     },
@@ -14,7 +14,8 @@ export default {
     },
     settings: {
       "better-tailwindcss": {
-        entryPoint: "src/app/globals.css",
+        cwd: "./packages/app",
+        entryPoint: "./src/globals.css",
         detectComponentClasses: true,
       },
     },
